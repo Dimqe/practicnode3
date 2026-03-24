@@ -1,0 +1,23 @@
+{
+  "name": "@deneq/practic-3",
+  "version": "1.0.5",
+  "description": "NPM practice project: initialization, dependencies, and scripts",
+  "main": "index.js",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/deneq/practic-3.git"
+  },
+  "keywords": [
+    "npm",
+    "practice",
+    "node"
+  ],
+  "author": "Dmytro Los",
+  "license": "ISC"
+}
